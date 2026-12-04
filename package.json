@@ -16,7 +16,7 @@
     "url": "git+https://github.com/ankaboot-source/wikiadviser.git"
   },
   "devDependencies": {
-    "supabase": "^3.3.0"
+    "supabase": "^3.4.0"
   },
   "keywords": [],
   "author": "",

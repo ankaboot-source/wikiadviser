@@ -50,7 +50,7 @@ importers:
         version: 0.3.7(@supabase/auth-ui-shared@0.1.8(@supabase/supabase-js@2.119.0))(@supabase/supabase-js@2.119.0)
       '@quasar/app-vite':
         specifier: ^2.6.2
-        version: 2.6.2(@quasar/extras@2.1.0)(@types/node@26.6.6)(eslint@8.57.1(supports-color@8.1.1))(jiti@2.7.0)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(rolldown@1.2.14)(sass@1.105.1)(supports-color@8.1.1)(terser@5.38.0)(typescript@5.9.3)(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
+        version: 2.6.2(@quasar/extras@2.1.0)(@types/node@26.6.6)(eslint@8.57.1(supports-color@8.1.1))(pinia@3.0.4(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(rolldown@1.2.14)(sass@1.105.1)(supports-color@8.1.1)(terser@5.51.4)(typescript@5.9.3)(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
       '@supabase/auth-ui-shared':
         specifier: ^0.1.8
         version: 0.1.8(@supabase/supabase-js@2.119.0)
@@ -2019,10 +2019,6 @@ packages:
   jackspeak@3.4.3:
     resolution: {integrity: sha512-OGlZQpz2yfahA/Rd1Y8Cd9SIEsqvXkLVoSw/cgwhnhFMDbsQFeZYoJJ7bIZBS9BcamUW96asq/npPWugM+RQBw==}
 
-  jiti@2.7.0:
-    resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
-    hasBin: true
-
   js-beautify@2.0.3:
     resolution: {integrity: sha512-cyFbh3tkPhknnTD/0bLf0T0yy2ZIbqL05mttzbt4y1Zfr7NxqXQZ62dkBLKs3oHH/lpjmDRAnciJiSUyOy8XwQ==}
     engines: {node: '>=14'}
@@ -2862,8 +2858,8 @@ packages:
   teex@1.0.1:
     resolution: {integrity: sha512-eYE6iEI62Ni1H8oIa7KlDU6uQBtqr4Eajni3wX7rpfXD8ysFx8z0+dri+KWEPWpBsxXfxu58x/0jvTVT1ekOSg==}
 
-  terser@5.38.0:
-    resolution: {integrity: sha512-a4GD5R1TjEeuCT6ZRiYMHmIf7okbCPEuhQET8bczV6FrQMMlFXA1n+G0KKjdlFCm3TEHV77GxfZB3vZSUQGFpg==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -3622,16 +3618,16 @@ snapshots:
 
   '@posthog/types@1.425.1': {}
 
-  '@quasar/app-vite@2.6.2(@quasar/extras@2.1.0)(@types/node@26.6.6)(eslint@8.57.1(supports-color@8.1.1))(jiti@2.7.0)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(rolldown@1.2.14)(sass@1.105.1)(supports-color@8.1.1)(terser@5.38.0)(typescript@5.9.3)(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))':
+  '@quasar/app-vite@2.6.2(@quasar/extras@2.1.0)(@types/node@26.6.6)(eslint@8.57.1(supports-color@8.1.1))(pinia@3.0.4(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(rolldown@1.2.14)(sass@1.105.1)(supports-color@8.1.1)(terser@5.51.4)(typescript@5.9.3)(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@quasar/render-ssr-error': 1.0.4
       '@quasar/ssl-certificate': 2.0.0
-      '@quasar/vite-plugin': 1.12.0(@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3))
+      '@quasar/vite-plugin': 1.12.0(@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3))
       '@types/chrome': 0.1.43
       '@types/compression': 1.8.1
       '@types/cordova': 11.0.3
       '@types/express': 5.0.6
-      '@vitejs/plugin-vue': 6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3))
+      '@vitejs/plugin-vue': 6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3))
       archiver: 7.0.1
       chokidar: 5.0.0
       ci-info: 4.4.0
@@ -3660,7 +3656,7 @@ snapshots:
       serialize-javascript: 7.1.2
       tinyglobby: 0.2.17
       ts-essentials: 10.2.1(typescript@5.9.3)
-      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0)
+      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4)
       vue: 3.5.45(typescript@5.9.3)
       vue-router: 4.5.0(vue@3.5.45(typescript@5.9.3))
       webpack-merge: 6.0.1
@@ -3723,11 +3719,11 @@ snapshots:
     dependencies:
       ci-info: 4.4.0
 
-  '@quasar/vite-plugin@1.12.0(@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3))':
+  '@quasar/vite-plugin@1.12.0(@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3)))(quasar@2.35.5)(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
-      '@vitejs/plugin-vue': 6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3))
+      '@vitejs/plugin-vue': 6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3))
       quasar: 2.35.5
-      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0)
+      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4)
       vue: 3.5.45(typescript@5.9.3)
 
   '@rolldown/binding-android-arm-eabi@1.2.14':
@@ -4045,10 +4041,10 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0))(vue@3.5.45(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.10(vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0)
+      vite: 8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4)
       vue: 3.5.45(typescript@5.9.3)
 
   '@vue/compiler-core@3.5.45':
@@ -5003,7 +4999,7 @@ snapshots:
       entities: 4.5.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.38.0
+      terser: 5.51.4
 
   htmlparser2@10.1.0:
     dependencies:
@@ -5113,9 +5109,6 @@ snapshots:
       '@isaacs/cliui': 8.0.2
     optionalDependencies:
       '@pkgjs/parseargs': 0.11.0
-
-  jiti@2.7.0:
-    optional: true
 
   js-beautify@2.0.3:
     dependencies:
@@ -5898,7 +5891,7 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  terser@5.38.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.6
       acorn: 8.18.0
@@ -5985,7 +5978,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.38.0):
+  vite@8.3.4(@types/node@26.6.6)(esbuild@0.27.7)(sass-embedded@1.105.1)(sass@1.105.1)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5996,10 +5989,9 @@ snapshots:
       '@types/node': 26.6.6
       esbuild: 0.27.7
       fsevents: 2.3.3
-      jiti: 2.7.0
       sass: 1.105.1
       sass-embedded: 1.105.1
-      terser: 5.38.0
+      terser: 5.51.4
 
   vue-component-type-helpers@3.3.9: {}
 
